@@ -18,7 +18,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useTheme } from "../ThemeContext";
 import { useDispatch } from "react-redux";
 
-import { projectsApi, type TProject  } from "../Features/Apis/Projects.Api";
+import { projectsApi, type TProject } from "../Features/Apis/Projects.Api";
 import {
   skillsApi,
   useGetSkillsQuery,
@@ -82,7 +82,7 @@ const QUICK_ACTIONS = [
 const PROFILE = {
   name: "Gakenye Ndiritu",
   university: "Laikipia University",
-  location: "Nyahururu, Kenya",
+  location: "Nyeri, Kenya",
   email: "codewithgakenye@gmail.com",
   availability: "Open to new projects and collaborations",
   certificates: [
@@ -189,9 +189,9 @@ const RESPONSES: Record<Exclude<Intent, "projects" | "skills" | "app_types" | "f
   greeting:
     "Hi there! 👋 I'm Gakenye's portfolio assistant.\n\nI can tell you about his projects, services, skills, certificates, pricing or availability — and help you book a discovery call.",
 
-  about: `${PROFILE.name} is a certified full-stack developer and final-year Computer Science student at ${PROFILE.university}.\n\nHe builds web and mobile apps end to end: interfaces, backend APIs, databases and integrations, with an interest in blockchain and AI.\n\nBased in ${PROFILE.location}. ${PROFILE.availability}.`,
+  about: `${PROFILE.name} is a certified full-stack developer and BSc Computer Science graduate from ${PROFILE.university}.\n\nHe builds web and mobile apps end to end: interfaces, backend APIs, databases and integrations, with an interest in blockchain and AI.\n\nBased in ${PROFILE.location}. ${PROFILE.availability}.`,
 
-  education: `Gakenye is a final-year BSc Computer Science student at ${PROFILE.university}, combining his studies with hands-on software projects.`,
+  education: `Gakenye is a BSc Computer Science graduate from ${PROFILE.university}, combining his studies with hands-on software projects.`,
 
   certificates: `Gakenye's training and certificates:\n\n${PROFILE.certificates.map((c) => `• ${c}`).join("\n")}`,
 
@@ -261,7 +261,7 @@ const INTENT_RULES: [Intent, string[]][] = [
   ["app_types", ["types of apps", "kind of apps", "kinds of apps", "what apps can you build", "apps you build", "apps i can build", "e-commerce", "ecommerce", "online store", "delivery app", "logistics", "ticketing", "events app", "school system", "school management", "booking app", "reservations", "fintech", "payments app", "property app", "rentals", "healthcare app", "clinic app", "social app", "community app"]],
   ["appointment", ["appointment", "book a call", "book a meeting", "schedule a call", "schedule a meeting", "set up a call", "set up a meeting", "meet with gakenye", "book gakenye", "call with gakenye", "discovery call", "consultation", "schedule"]],
   ["about", ["who are you", "who is gakenye", "about gakenye", "tell me about gakenye", "about me", "your story", "your background", "introduce yourself", "your profession", "are you a developer", "are you a software engineer"]],
-  ["education", ["where did you study", "which university", "your education", "your degree", "what are you studying", "laikipia", "are you a student", "what school"]],
+  ["education", ["where did you study", "which university", "your education", "your degree", "what are you studying", "laikipia", "are you a student", "what school", "did you graduate", "have you graduated"]],
   ["certificates", ["certificate", "certification", "certified", "teach2give", "sololearn", "training program"]],
   ["availability", ["are you available", "available for", "open for projects", "accepting projects", "open to collaborations", "are you hiring"]],
   ["projects", ["project", "portfolio", "your work", "examples", "case study", "built before", "what have you built"]],
